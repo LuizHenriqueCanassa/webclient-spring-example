@@ -1,3 +1,12 @@
 spring:
   application:
     name: user-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/webclient-example-db
+    username: webclient-example-user
+    password: webclient-example-password
+  jpa:
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8181

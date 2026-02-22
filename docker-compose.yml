@@ -7,5 +7,3 @@ services:
       POSTGRES_DB: webclient-example-db
     ports:
       - "5432:5432"
-    volumes:
-      - db_data:/var/lib/postgresql/data
