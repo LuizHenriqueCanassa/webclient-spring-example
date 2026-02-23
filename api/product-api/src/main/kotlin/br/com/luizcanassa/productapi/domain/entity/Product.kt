@@ -1,4 +1,4 @@
-package br.com.luizcanassa.userapi.domain.entity
+package br.com.luizcanassa.productapi.domain.entity
 
 import jakarta.persistence.Column
 import jakarta.persistence.Entity
@@ -7,20 +7,21 @@ import jakarta.persistence.GenerationType
 import jakarta.persistence.Id
 import jakarta.persistence.Table
 import org.hibernate.annotations.CreationTimestamp
+import java.math.BigDecimal
 import java.time.LocalDateTime
 
 @Entity
-@Table(name = "users")
-class UserEntity(
+@Table(name = "products")
+class Product(
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     val id: Long? = null,
     @Column(nullable = false, unique = true)
-    val username: String,
+    val name: String,
+    val description: String,
     @Column(nullable = false)
-    val password: String,
-    @Column(nullable = false, unique = true)
-    val email: String,
+    val price: BigDecimal,
     @CreationTimestamp
     val createdAt: LocalDateTime? = null,
-)
+) {
+}
